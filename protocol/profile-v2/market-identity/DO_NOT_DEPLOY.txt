@@ -1,0 +1,5 @@
+UNREVIEWED PROFILE-V2 PROOF-LAYER SOURCE CANDIDATE. Local synthetic checks only.
+No production authorization, signing, wallet access, native proof generation, settlement, deployment or market creation.
+Do not reuse C6 verification keys or remove test guards in old adapters.
+Actual on-chain initialization, irreversible liquidity locking, unspent reserve authentication, confidentiality and independent custody review remain open.
+PRODUCTION AND RELEASE BLOCKED.

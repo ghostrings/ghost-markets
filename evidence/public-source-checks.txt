@@ -1,0 +1,86 @@
+INTEGRITY PASSED: 106 snapshot files; 80 original source identities.
+
+=== protocol/profile-v2/market-identity/check-source.py ===
+test_all_three_retained_histories (__main__.Checks.test_all_three_retained_histories) ... ok
+test_bound_mint_and_genesis (__main__.Checks.test_bound_mint_and_genesis) ... ok
+test_crate_pins (__main__.Checks.test_crate_pins) ... ok
+test_economic_relation_preserved (__main__.Checks.test_economic_relation_preserved) ... ok
+test_exact_public_abi (__main__.Checks.test_exact_public_abi) ... ok
+test_mint_admission_and_binding (__main__.Checks.test_mint_admission_and_binding) ... ok
+test_no_new_spending_or_proving_path (__main__.Checks.test_no_new_spending_or_proving_path) ... ok
+test_operation_scope (__main__.Checks.test_operation_scope) ... ok
+test_original_economic_profile (__main__.Checks.test_original_economic_profile) ... ok
+test_shared_commitment_implementation (__main__.Checks.test_shared_commitment_implementation) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.041s
+
+OK
+
+=== tools/runner-guard/test-runner.py ===
+test_artifact_tamper (__main__.Tests.test_artifact_tamper) ... ok
+test_bad_anchor (__main__.Tests.test_bad_anchor) ... ok
+test_crashes_never_pass (__main__.Tests.test_crashes_never_pass) ... ok
+test_log_complete (__main__.Tests.test_log_complete) ... ok
+test_manifest_path_rejection (__main__.Tests.test_manifest_path_rejection) ... ok
+test_missing_and_duplicate_marker (__main__.Tests.test_missing_and_duplicate_marker) ... ok
+test_mock_first_crash_stops (__main__.Tests.test_mock_first_crash_stops) ... ok
+test_mock_orchestration_and_evidence (__main__.Tests.test_mock_orchestration_and_evidence) ... ok
+test_negative_not_positive (__main__.Tests.test_negative_not_positive) ... ok
+test_schedule (__main__.Tests.test_schedule) ... ok
+test_source_isolation (__main__.Tests.test_source_isolation) ... ok
+test_watchdog_clean_exit (__main__.Tests.test_watchdog_clean_exit) ... ok
+test_watchdog_nonzero_exit (__main__.Tests.test_watchdog_nonzero_exit) ... ok
+test_watchdog_timeout_with_child (__main__.Tests.test_watchdog_timeout_with_child) ... ok
+test_wrong_archive_and_changed_source (__main__.Tests.test_wrong_archive_and_changed_source) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.636s
+
+OK
+
+=== reference/c6/check_package.py ===
+test_abi (__main__.Checks.test_abi) ... ok
+test_abi_extra (__main__.Checks.test_abi_extra) ... ok
+test_abi_private (__main__.Checks.test_abi_private) ... ok
+test_abi_width (__main__.Checks.test_abi_width) ... ok
+test_duplicate_json (__main__.Checks.test_duplicate_json) ... ok
+test_export (__main__.Checks.test_export) ... ok
+test_field (__main__.Checks.test_field) ... ok
+test_manifest (__main__.Checks.test_manifest) ... ok
+test_manifest_paths (__main__.Checks.test_manifest_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.003s
+
+OK
+
+=== reference/c6/test_prior.py ===
+test_c1_c5_record_shapes (__main__.Prior.test_c1_c5_record_shapes) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.006s
+
+OK
+
+=== reference/c14/test_prepare.py ===
+test_authorization_absent (__main__.Tests.test_authorization_absent) ... ok
+test_bad_economic_statement (__main__.Tests.test_bad_economic_statement) ... ok
+test_broken_state_link (__main__.Tests.test_broken_state_link) ... ok
+test_early_graduate_and_overclaim (__main__.Tests.test_early_graduate_and_overclaim) ... ok
+test_exact_vectors (__main__.Tests.test_exact_vectors) ... ok
+test_final_accounting (__main__.Tests.test_final_accounting) ... ok
+test_finite_funding (__main__.Tests.test_finite_funding) ... ok
+test_funding_marker_at_graduation (__main__.Tests.test_funding_marker_at_graduation) ... ok
+test_lifecycle_phases (__main__.Tests.test_lifecycle_phases) ... ok
+test_manifest_paths (__main__.Tests.test_manifest_paths) ... ok
+test_mock_statements (__main__.Tests.test_mock_statements) ... ok
+test_prior_output_reuse (__main__.Tests.test_prior_output_reuse) ... ok
+test_unexpected_tree_advance (__main__.Tests.test_unexpected_tree_advance) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.020s
+
+OK
+
+SOURCE CHECKS PASSED: 48/48 Python tests only. No Rust/SBF/proof/runtime/audit pass granted.

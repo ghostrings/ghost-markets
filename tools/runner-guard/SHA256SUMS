@@ -1,0 +1,6 @@
+dbb9e4b95023922585d0907e1fbadd8b5772f7e3b15ba15b6fc727c50b82a4ce  ./AUTHORING-REPORT.json
+6725ad785747ccda47f7d7db473c4f87df8fd9909522046c5fc24f8ca5bd9bfc  ./DO_NOT_DEPLOY.txt
+509dfca2e2bf61219b01980aad578849fbf36e70ddaf24722e587174e1436926  ./README.md
+b9d9d886d305bc2bd65ef5bf24ebac05662fb2aa8a6ad37ca2b892397b3dad9e  ./diagnose-existing.py
+9c7c8d9d61b0a888eb07b1245774d51412ee53ee819be1f68dd1e8fb386faf7f  ./resume-isolated.py
+bc2115b7957331a83a8b1416b1223d04bcfe06acb40b34adbf3c591c7e109096  ./test-runner.py

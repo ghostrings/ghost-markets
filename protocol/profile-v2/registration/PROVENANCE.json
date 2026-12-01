@@ -1,0 +1,12 @@
+{
+  "scope": "INACTIVE_REGISTRATION_SOURCE_ONLY",
+  "audit_handoff_sha256": "0b05e158ea3ddb4f5f17901fc8bec53ed563ec070f57f0c45a7ebc6b6a99f7bb",
+  "embedded_initializer_sha256": "d3fc8503d78666d89ff4d8e9f91fbda93b76bf35a23312d62c9c4554968ecf83",
+  "baseline_manifest_verified": true,
+  "admission_module_unchanged": true,
+  "compiled": false,
+  "runtime_tested": false,
+  "actual_market_initialization": false,
+  "independent_audit": false,
+  "production": "BLOCKED"
+}

@@ -1,0 +1,2 @@
+LOCAL SYNTHETIC CIRCUIT ONLY. PRODUCTION BLOCKED.
+This package does not include a settlement adapter or spend authorization. Its SDK note identities, market identifiers, values and salts are synthetic and publicly predictable. Its proving setup is deliberately insecure and test-only. No wallet, real user data, real funds, public RPC or deployment. Never reuse generated proving/verifying keys, witness data or fixture identities in production. Do not upload generated input, proof or key directories.

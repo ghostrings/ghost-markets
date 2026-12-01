@@ -1,0 +1,19 @@
+{
+  "correspondence_files": "not included",
+  "credential_screening": "limited pattern screen, no matches; not a security guarantee",
+  "github_actions": "WORKFLOW_INCLUDED_NOT_EXECUTED",
+  "independent_audit": "NOT_PERFORMED",
+  "native_runtime": "NOT_PERFORMED",
+  "operator_reported_admission_tests": 8,
+  "operator_reported_relation_processes": 43,
+  "original_manifest_entries_checked": 83,
+  "original_packages": 6,
+  "preserved_original_source_files": 80,
+  "python": "3.13.5",
+  "release": "BLOCKED",
+  "rust_compilation": "NOT_PERFORMED",
+  "scope": "public source packaging and Python source/reference checks only",
+  "source_check_log_scope": "pre-final snapshot seal, before evidence files added; source tests unchanged",
+  "source_check_log_sha256": "b352e51cdc5cf9820e3fd34f3780843d45c0c9a803f23515dde22b026dd78069",
+  "source_tests_passed": 48
+}

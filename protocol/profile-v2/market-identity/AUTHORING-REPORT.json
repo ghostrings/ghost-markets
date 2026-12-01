@@ -1,0 +1,15 @@
+{
+  "actual_onchain_initialization": "NOT_IMPLEMENTED",
+  "archive_manifest_entries_verified": 65,
+  "bash_syntax": "PASSED",
+  "compiled_relation_evaluation": "NOT_PERFORMED",
+  "on_chain_permanent_lock": "NOT_ESTABLISHED",
+  "production": "BLOCKED",
+  "proof_generation": "NOT_PERFORMED",
+  "release": "BLOCKED",
+  "rust_compilation": "NOT_PERFORMED",
+  "scope": "SOURCE_AND_EXACT_ARITHMETIC_CHECKS_ONLY",
+  "source_checks_passed": 10,
+  "uploaded_archives_verified": 3,
+  "xark_compilation": "NOT_PERFORMED"
+}

@@ -1,0 +1,87 @@
+fn check_economic_transition(
+    old_config: Public<[Field; 2]>, new_config: Public<[Field; 2]>, request: Private<[Field; 3]>, flags: Public<[Field; 5]>,
+    old: Private<[Field; 11]>, new: Private<[Field; 11]>,
+    receipt: Private<[Field; 11]>, q_nonzero: Private<Field>, version_nonzero: Private<Field>,
+) {
+    let z=f(0); let one=f(1);
+    // Public candidate profile and immutable fee tier; not market authentication.
+    require_eq(old_config[0], one);
+    require_eq(new_config[0], old_config[0]);
+    require_eq(new_config[1], old_config[1]);
+    let tier = old_config[1];
+    let b=flags[0]; let s=flags[1]; let g=flags[2]; let c=flags[3]; let p=flags[4];
+    let trade=b+s; let claim=c+p;
+    for i in 0..5 { bit(flags[i]); }
+    require_eq(b+s+g+c+p,one);
+    require_eq((tier-f(200))*(tier-f(300))*(tier-f(400)),z);
+    for i in 0..3 { r64(request[i]); }
+    for i in 0..11 { r64(receipt[i]); }
+    state(old); state(new);
+    // Version zero denotes canonical initial accounting state, not a funded account.
+    bit(version_nonzero);
+    require_eq(old[3]*(one-version_nonzero),z);
+    r64(old[3]-version_nonzero);
+    let initial=one-version_nonzero;
+    require_eq(initial*(old[0]-one),z);
+    require_eq(initial*(old[4]-supply()),z);
+    for i in 5..11 { require_eq(initial*old[i],z); }
+
+    bit(q_nonzero);
+    require_eq(new[5]*(one-q_nonzero),z); r64(new[5]-q_nonzero);
+    require_eq(request[0],old[3]); require_eq(new[3],old[3]+one);
+    // One-way graduation; claims preserve the phase; trades unavailable in Ready.
+    require_eq(trade*old[1],z);
+    require_eq(g*(one-old[1]),z);
+    require_eq(new[2],old[2]+g);
+    require_eq(claim*(new[1]-old[1]),z);
+    require_eq(s*new[1],z);
+    require_eq(g*request[1],z); require_eq((g+claim)*request[2],z);
+    r64(claim*(request[1]-one));
+    // Inactive receipt entries must be zero.
+    require_eq((one-s)*receipt[0],z);
+    require_eq((one-b)*receipt[1],z);
+    require_eq((one-b)*receipt[2],z);
+    require_eq((one-s-claim)*receipt[3],z);
+    require_eq((one-s)*receipt[4],z);
+    require_eq((one-b)*receipt[5],z);
+    require_eq((one-trade)*receipt[6],z);
+    require_eq((one-c)*receipt[9],z); require_eq((one-p)*receipt[10],z);
+    // Input caps and minimum outputs. A curve sell may return unused base.
+    require_eq(b*(receipt[2]+receipt[5]-request[1]),z);
+    require_eq(s*(receipt[0]+receipt[4]-request[1]),z);
+    r64(b*(receipt[1]-one)); r64(b*(receipt[1]-request[2]));
+    r64(b*(receipt[2]-receipt[6]-one));
+    r64(s*(receipt[0]-one)); r64(s*(receipt[3]-one)); r64(s*(receipt[3]-request[2]));
+    r64(s*(supply()-old[4]-request[1]));
+    require_eq(old[2]*(receipt[4]+receipt[5]),z);
+    require_eq(b*old[0]*new[0]*receipt[5],z);
+    // Quote-denominated ceil fee. Both inequalities are integer bounded.
+    let gross=receipt[2]+s*(receipt[3]+receipt[6]);
+    r64(gross);
+    let fee_slack=receipt[6]*f(10_000)-gross*tier;
+    r64(fee_slack); r64(f(9999)-fee_slack);
+    require_eq(receipt[7]+receipt[8],receipt[6]);
+    require_eq(f(3)*receipt[6]+old[8],f(10)*receipt[7]+new[8]);
+    // Principal transitions and per-category fee liability/payment updates.
+    require_eq(claim*(receipt[3]-request[1]),z);
+    require_eq(c*(receipt[9]-request[1]),z);
+    require_eq(p*(receipt[10]-request[1]),z);
+    require_eq(new[4]+receipt[1],old[4]+receipt[0]);
+    require_eq(new[5]+s*(receipt[3]+receipt[6]),old[5]+b*(receipt[2]-receipt[6]));
+    require_eq(new[6]+receipt[9],old[6]+receipt[7]);
+    require_eq(new[7]+receipt[10],old[7]+receipt[8]);
+    require_eq(new[9],old[9]+receipt[9]); require_eq(new[10],old[10]+receipt[10]);
+    require_eq(old[5]+old[6]+old[7]+receipt[2],new[5]+new[6]+new[7]+receipt[3]);
+    // Terminal buy uses the least gross input that reaches the canonical endpoint.
+    r128(b*old[0]*new[1]*(f(10_000)*(receipt[2]-receipt[6])-one-(receipt[2]-one)*(f(10_000)-tier)));
+    // Curve sell maximality: if some quote remains, one more lamport of gross
+    // output would require more base than the request allows.
+    r128(s*old[0]*q_nonzero*(k()-one-(old[4]+request[1]+vb())*(new[5]+vq()-one)));
+    // Exact ceiling rounding of the post-graduation constant-product swap.
+    let prior_k=old[4]*old[5]; let next_k=new[4]*new[5];
+    r128(trade*old[2]*(next_k-prior_k));
+    r128(b*old[2]*(prior_k-one-(new[4]-one)*new[5]));
+    r128(s*old[2]*(prior_k-one-new[4]*(new[5]-one)));
+}
+
+

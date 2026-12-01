@@ -1,0 +1,16 @@
+{
+  "c6_helper_transformation": "MATCHED",
+  "c6_source_manifest_checks": 21,
+  "e5_sources_matched": 2,
+  "local_candidate_evidence": "NOT_AVAILABLE_HERE",
+  "native_ledger_execution": "NOT_PERFORMED",
+  "python_tests_passed": 13,
+  "reference_actor_output_reuses": 3,
+  "reference_funding_events": 3,
+  "reference_transitions": 10,
+  "release": "BLOCKED",
+  "revision": "V46 C14",
+  "rust_compilation": "NOT_PERFORMED",
+  "scope": "AUTHORING_ONLY",
+  "xark_execution": "NOT_PERFORMED"
+}

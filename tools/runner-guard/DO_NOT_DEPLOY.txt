@@ -1,0 +1,3 @@
+LOCAL SYNTHETIC TEST HARNESS ONLY. No change to circuit constraints or custody.
+No production setup, key, signing, transaction, deployment or authorization.
+The original SIGSEGV has not been root-caused. Production and release BLOCKED.

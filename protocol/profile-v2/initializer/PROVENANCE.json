@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "ghost-market-identity-genesis.zip": "d7276424b5dbae81ecab50b889416c2c4fc29ff161ad54f6b4c1561127e78029",
+    "ghost-build1-signed-staged-lifecycle-fix1 (1).zip": "45917210979c43341f15268d61ebeffc88bcb89052e8b1ae3c80f295e7308a2b",
+    "privacycash-main (1).zip": "ed06381953df9a571410b70b28fe8cfd80d4e231b8b8bf9fcbb2e9573abbbe36"
+  },
+  "input_crc_checks": "passed",
+  "manifest_entries_verified": {
+    "market_genesis": 27,
+    "signed_lifecycle": 29
+  },
+  "market_config_sha256": "99d2b9cba9dc5c83e3a7d577c4ae8705498dd2338cb96428dc0e079b28c022f1",
+  "operator_reported_candidate": "market-genesis-isolated-guard.tkfosnwo",
+  "rust_compilation": "NOT_PERFORMED",
+  "independent_audit": "NOT_PERFORMED",
+  "release": "BLOCKED"
+}

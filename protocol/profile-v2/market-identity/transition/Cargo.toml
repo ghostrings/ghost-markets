@@ -1,0 +1,22 @@
+[package]
+name = "ghost-market-bound-transition"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+xark = "=0.3.1"
+xark-poseidon = "=0.3.1"
+spr-circuit = "=0.10.0"
+spr-interface = { version = "=0.10.0", default-features = false }
+
+[dev-dependencies]
+spr-instruction = "=0.10.0"
+spr-transaction = "=0.10.0"
+solana-address = { version = "2.7", features = ["copy", "curve25519"] }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(xark)', 'cfg(xark_client)'] }

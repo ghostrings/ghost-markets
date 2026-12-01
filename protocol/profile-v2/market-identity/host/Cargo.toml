@@ -1,0 +1,25 @@
+[package]
+name = "ghost-atomic-cpi-host"
+version = "0.1.0"
+edition = "2024"
+publish = false
+[dependencies]
+ghost-market-bound-transition = { path = "../transition" }
+ghost-market-bound-genesis = { path = "../genesis" }
+spr-circuit = "=0.10.0"
+spr-interface = { version = "=0.10.0", default-features = false }
+spr-instruction = "=0.10.0"
+spr-transaction = "=0.10.0"
+spr-keypair = "=0.10.0"
+spr-client = { version = "=0.10.0", features = ["reqwest"] }
+spr-hasher = "=0.8.0"
+spr-merkle-tree = "=0.10.0"
+spr-tree = "=0.10.0"
+num-bigint = "0.4"
+solana-address = {version="2.7",features=["copy","curve25519"]}
+solana-keypair = "3"
+solana-signer = "3"
+solana-account = "=4.7.0"
+solana-instruction = "=3.5.1"
+solana-pubkey = {version="=4.3.0",features=["curve25519"]}
+mollusk-svm = "=0.16.4"

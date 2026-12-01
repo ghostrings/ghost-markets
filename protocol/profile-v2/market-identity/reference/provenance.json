@@ -1,0 +1,24 @@
+{
+  "c6_circuit_sha256": "c8b3a30161e371be38273d98afa1fc12f0f5beff841d913ac0bd6730f1257f8c",
+  "c6_manifest_sha256": "80029017aa1160121813f8ace2ad58aacc5c89c9f96ed7a631eec084cecdc821",
+  "economic_relation_original_sha256": "aac0d7f57f9e49f6790b4e17465053be897d1ee789e773fb3c4e35c13e5d794d",
+  "economic_relation_v2_sha256": "abe2c355c3b63d8ea15dffd1be4587718b9974416fa971e9bc697c1de3c54b5f",
+  "genesis_public_fields": 31,
+  "prior_archives": [
+    {
+      "archive": "ghost-build1-signed-staged-lifecycle-fix1 (1).zip",
+      "sha256": "45917210979c43341f15268d61ebeffc88bcb89052e8b1ae3c80f295e7308a2b"
+    },
+    {
+      "archive": "ghost-v46-c6-committed-state(1).zip",
+      "sha256": "5746a5c87c780e255e936aeecd4ea5a569130f37e01fecea309140cc499f4855"
+    },
+    {
+      "archive": "ghost-v46-c14-funded-lifecycle(1).zip",
+      "sha256": "540a7113642e18a66eb4c55b439d01ac3364066e8268321e1d84908346581eb1"
+    }
+  ],
+  "release": "BLOCKED",
+  "scope": "MARKET_BOUND_PROOF_LAYER_SOURCE_CANDIDATE",
+  "transition_public_fields": 53
+}

@@ -1,0 +1,146 @@
+{
+  "packages": [
+    {
+      "archive": "market-identity-genesis.zip",
+      "excluded_files": [],
+      "original_manifest_entries": 27,
+      "original_sha256": "d7276424b5dbae81ecab50b889416c2c4fc29ff161ad54f6b4c1561127e78029",
+      "preserved_files": {
+        "AUTHORING-REPORT.json": "176133cd046bbd78e8b0cfcb876cd3358f7e9fd23efa59073bab216f236226ae",
+        "DO_NOT_DEPLOY.txt": "d38ecca611baf0006619affb5f4c59008a7b199082a5b0e1d72957597870a0ff",
+        "MARKET-ABI.md": "193ee70dec38e6af4987f1fbce2067244e2f0e7f646e341640acc431cca829b6",
+        "README.md": "39b21ba9d9c0fbe72418666cf7d024e550f139adcf42645d1c72d9e4aebf6788",
+        "check-source.py": "783a430ba2d1e900351cfcb9526fb2cb0462adfefaa8c5d63366065744cce86b",
+        "genesis/Cargo.lock": "d8ec4781c0f100a7a62808b12d976d81a4b4a8df952e1248a52f5446e3f50a29",
+        "genesis/Cargo.toml": "a73caba8998ac299e0ff393be186a86365b7f5fe733a54052d8f45e20000faf1",
+        "genesis/rust-toolchain.toml": "dbc9ef41d801c3173680ffbadb5b0afbd818eb8b06fee6ed6d88cc8f375984dd",
+        "genesis/src/lib.rs": "8f23e3f997c86052d560247252cd3a42cb4f78c11a554e4ac6c36b248c331adf",
+        "host/Cargo.lock": "fff826b8e564e00ab493a2485774d1be9f425fcda3907f114ad7164f2d650acb",
+        "host/Cargo.toml": "0c0ef164ad752c698675f0bc69382af687969cb971058430854f7164281a6431",
+        "host/rust-toolchain.toml": "dbc9ef41d801c3173680ffbadb5b0afbd818eb8b06fee6ed6d88cc8f375984dd",
+        "host/src/lib.rs": "392a0f7bb382faf1eba60aefd17ea77258068e8bb631460790c4642971612864",
+        "host/src/market_config.rs": "99d2b9cba9dc5c83e3a7d577c4ae8705498dd2338cb96428dc0e079b28c022f1",
+        "host/tests/market_bound.rs": "2982939a4b3de0d95bd32cd6e4c01a21658406d556fe87e0f270bd3f0d297532",
+        "host/tests/support/tree.rs": "7fd4d7c3255dcbc078f325e5092c64f865453e435700affc59c330de7d27e4da",
+        "reference/c6-economic-relation.rs.txt": "aac0d7f57f9e49f6790b4e17465053be897d1ee789e773fb3c4e35c13e5d794d",
+        "reference/e3_economics.py": "74180ccbabc1b8c52d9f5269eaee711a0d584d7dbaed8a0d5f7907195192a30a",
+        "reference/economics.rs": "741152afc028e0e025a75b31117ef703061d2fb2d962cf48a4b082437d4c0c4f",
+        "reference/finite-accounting.json": "3305eca0738a2082ad71c53973220e7c83e2ad9307f10360e3aa51733c0508bc",
+        "reference/provenance.json": "811ea6a2099946c7fdcc630528fb7ab2dc7e37a8cbe18971b4d449ea30976084",
+        "reference/state-vectors.csv": "f04f8fee94b3c87733eb3bfbb732952d5596b7cad3216fa4f896d305c2a976d9",
+        "run-local.sh": "8a6d569602ed02f27f9d23fc9d1d162c9c1393363a58a7d41150837728d827e8",
+        "transition/Cargo.lock": "e0e764208d36e2d0b17770dc6a11acd634847d23c3b7361a1bf5185a0e91be26",
+        "transition/Cargo.toml": "97457253d59666043faeb81a15e0bc8cdf8db9d2c0f7adddea8559459b3acbce",
+        "transition/rust-toolchain.toml": "dbc9ef41d801c3173680ffbadb5b0afbd818eb8b06fee6ed6d88cc8f375984dd",
+        "transition/src/lib.rs": "25307d2306e5a782fd17d1db9f1ccb880eadffcb92534a7ae3cab758ff629996"
+      },
+      "repository_directory": "protocol/profile-v2/market-identity"
+    },
+    {
+      "archive": "initializer-review.zip",
+      "excluded_files": [
+        "RELEASE-REVIEW.md"
+      ],
+      "original_manifest_entries": 7,
+      "original_sha256": "d3fc8503d78666d89ff4d8e9f91fbda93b76bf35a23312d62c9c4554968ecf83",
+      "preserved_files": {
+        "DO_NOT_DEPLOY.txt": "1b4d55e7fdcebaffa88167f89ac5b6269c37fcea9d0dc5f7ed0018ceac44e6d8",
+        "MARKET-ABI.md": "193ee70dec38e6af4987f1fbce2067244e2f0e7f646e341640acc431cca829b6",
+        "PROVENANCE.json": "84c199ee4ec8163aacad5f9528b3864b96a9ee721da1fe7dc9b747a0371296f7",
+        "README.md": "d3dc04738cf0056de19de317d7564a3d3235ed22aa2b97b9b34a44b854922ea5",
+        "src/market_config.rs": "99d2b9cba9dc5c83e3a7d577c4ae8705498dd2338cb96428dc0e079b28c022f1",
+        "src/runtime_mint.rs": "afcb6fd8db02197af9c0a6a000a49a39d993f025c24a986c002e84f94de9fa04"
+      },
+      "repository_directory": "protocol/profile-v2/initializer"
+    },
+    {
+      "archive": "registration-source.zip",
+      "excluded_files": [],
+      "original_manifest_entries": 7,
+      "original_sha256": "fcd98a47ac2666bcb9430915b78bed35009a71f27ab59113e1136c04c2549d0a",
+      "preserved_files": {
+        "Cargo.toml": "89018c578ea4d4ea96228dbd89c63421fec2c2d5f5c866b9fc3e3585c7e7c2d7",
+        "DO_NOT_DEPLOY.txt": "65b01fd63bf19273fbf6de36f09f8a86b49ae2318d0496a3d1160300ac00300e",
+        "MARKET-ABI.md": "193ee70dec38e6af4987f1fbce2067244e2f0e7f646e341640acc431cca829b6",
+        "PROVENANCE.json": "582a57413322f0485c856176fe091742e5158ab874c1ba5c6d5e91e3295dc0e9",
+        "README.md": "feab6091eddac45e9ddc21d4b23b2f93b131326dc76e4e8ba524c024318084a4",
+        "src/lib.rs": "e692d6cf27ce7809edc1eb2c7ea47a9f219c8082c045197c10683d009c48a6a6",
+        "src/market_config.rs": "99d2b9cba9dc5c83e3a7d577c4ae8705498dd2338cb96428dc0e079b28c022f1"
+      },
+      "repository_directory": "protocol/profile-v2/registration"
+    },
+    {
+      "archive": "market-genesis-runner-guard.zip",
+      "excluded_files": [],
+      "original_manifest_entries": 6,
+      "original_sha256": "2ea37d31fcd0cf0eb8609b4da103c07b496715014505f848dcfb3615ca9f7710",
+      "preserved_files": {
+        "AUTHORING-REPORT.json": "dbb9e4b95023922585d0907e1fbadd8b5772f7e3b15ba15b6fc727c50b82a4ce",
+        "DO_NOT_DEPLOY.txt": "6725ad785747ccda47f7d7db473c4f87df8fd9909522046c5fc24f8ca5bd9bfc",
+        "README.md": "509dfca2e2bf61219b01980aad578849fbf36e70ddaf24722e587174e1436926",
+        "diagnose-existing.py": "b9d9d886d305bc2bd65ef5bf24ebac05662fb2aa8a6ad37ca2b892397b3dad9e",
+        "resume-isolated.py": "9c7c8d9d61b0a888eb07b1245774d51412ee53ee819be1f68dd1e8fb386faf7f",
+        "test-runner.py": "bc2115b7957331a83a8b1416b1223d04bcfe06acb40b34adbf3c591c7e109096"
+      },
+      "repository_directory": "tools/runner-guard"
+    },
+    {
+      "archive": "C6-committed-state.zip",
+      "excluded_files": [
+        "run-local.sh"
+      ],
+      "original_manifest_entries": 21,
+      "original_sha256": "5746a5c87c780e255e936aeecd4ea5a569130f37e01fecea309140cc499f4855",
+      "preserved_files": {
+        "AUTHORING-REPORT.json": "e530df14379c0f4948e6c8f4f3b08b0c5cd82ab6418be21b967be4d67bac658d",
+        "DO_NOT_DEPLOY.txt": "cd38fde8eda39d733ac7b6bbda1a0b114df639eeea228fc1f65ac497e1411df8",
+        "README.md": "7606727e2162c77bdcd07e2ae439b8bfaefe61dceba05d76ad5732b2cd705745",
+        "check_package.py": "ba17ccb8a3acad17576514d7315de1b1aa154d07c8bb539de87068f5402907dc",
+        "circuit/Cargo.lock": "b18160cb7ff3a162e2e357fe98a610ac69864b4ab1e18e8d4f4b7089858ecae5",
+        "circuit/Cargo.toml": "685f11d6a0394ed7a02e1ac851e6a2dd3e99d40c4e2a224901e452fdfcf5394b",
+        "circuit/rust-toolchain.toml": "dbc9ef41d801c3173680ffbadb5b0afbd818eb8b06fee6ed6d88cc8f375984dd",
+        "circuit/src/lib.rs": "c8b3a30161e371be38273d98afa1fc12f0f5beff841d913ac0bd6730f1257f8c",
+        "host/Cargo.lock": "25c5e0eb0c1a96b215e088c4925abd581eed25cd1d019f496c3546fa52c1d902",
+        "host/Cargo.toml": "25b35621fc02ab8af6e2f6c33da7cfe3430041e781ea8ec57d2e4e74dd50465b",
+        "host/tests/committed_state.rs": "e3b5a64be713e139409bd2cb268e3d6c6443286e33245796f525bf504e3995e9",
+        "host/tests/support/tree.rs": "7fd4d7c3255dcbc078f325e5092c64f865453e435700affc59c330de7d27e4da",
+        "reference/C1-SHA256SUMS.txt": "55dc7a478881dedb10f7702e528be6a5dc75c590ac635968486720e9344d4f1b",
+        "reference/C1-lib.rs.txt": "5a44a091ab56bccb58eb01836509caf845a2e4a91198ba79fa870eebdc4101ba",
+        "reference/C1-sdk_bridge.rs.txt": "884a180058b3b7f92675b8d9ed55562b0fbe43b2f49674518599405c41c4bbe8",
+        "reference/ECONOMIC-BASELINE.md": "fbdddafbca75348b593f28e460cda0fb910e6be5cb491a6473384def6a11e2ac",
+        "reference/check_c1_vectors.py": "f4b78859c78e668e43e57b4e480d31f3765d8101fc62428c8efc909d93e04953",
+        "reference/pins.json": "2a80828fdff772aa46568d9ead8b9581e4f41ff7b518a489ef38f6de8f5406e5",
+        "reference/state-vectors.csv": "f04f8fee94b3c87733eb3bfbb732952d5596b7cad3216fa4f896d305c2a976d9",
+        "test_prior.py": "9392b252cc2ca130bfc1d841bc176311e193c432d0b0f7a79e1cf87b229df6ae"
+      },
+      "repository_directory": "reference/c6"
+    },
+    {
+      "archive": "C14-funded-lifecycle.zip",
+      "excluded_files": [
+        "run-local.sh"
+      ],
+      "original_manifest_entries": 15,
+      "original_sha256": "540a7113642e18a66eb4c55b439d01ac3364066e8268321e1d84908346581eb1",
+      "preserved_files": {
+        "AUTHORING-REPORT.json": "89af108698da7a9ac7f25e8bf38772d50170d4191eedc4185ec60e45ed68d83b",
+        "DO_NOT_DEPLOY.txt": "b91eb2b1faec75c363cce006d98af5757afa5a891b7837dff367e6f18e06aede",
+        "README.md": "3b68ef63da997ccc7ac215e44314d0fe482db3acf6eccc87e5a29bb293436b81",
+        "REFERENCE-REPORT.json": "3305eca0738a2082ad71c53973220e7c83e2ad9307f10360e3aa51733c0508bc",
+        "e3_economics.py": "74180ccbabc1b8c52d9f5269eaee711a0d584d7dbaed8a0d5f7907195192a30a",
+        "economics.rs": "741152afc028e0e025a75b31117ef703061d2fb2d962cf48a4b082437d4c0c4f",
+        "funded-vectors.csv": "ccf0177c41e812364a8b04e7e3e72d2dbca12ce5cdde7f2c0cde8223c23d1a8e",
+        "funded_lifecycle.rs": "b09339b99cf9c3bcf0088219b2239dcfca709911e389a244113bbe1936f10b80",
+        "funded_records.rs": "2173f0af5d1e875fc8012625ced51c6ebe2baa204318e1e6b347c8552b89d003",
+        "manifest.py": "f6e55b4e805a162af0e88cd8ff7dc2b9e28d981b1fbea76f0520c3b1b6421613",
+        "oracle.py": "31a0c5e0bcedd8e3039fcd86d2af7a28d22b26d372d878a7dbb912617d45cd8b",
+        "prepare.py": "6d8585a9e4ea82a0d614a29743aaef8c136398484f3e5adbb183e404fc84995d",
+        "state_format.py": "036e99d4e10eefec92911c70ff0a49134a47b43c6a73e1566ebe067d2215289b",
+        "test_prepare.py": "a9a93393840d22e6d2f0849ca1a321b2b030e7ded3687be0bcdd996777be1190"
+      },
+      "repository_directory": "reference/c14"
+    }
+  ],
+  "schema": 1,
+  "scope": "selected original source files, exact bytes; not an audit or complete implementation"
+}

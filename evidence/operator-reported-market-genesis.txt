@@ -1,0 +1,26 @@
+Source: operator-pasted terminal output in the project conversation, 2026-12-01. Not a signed log or independently reproduced evidence. Personal home path removed.
+
+GHOST MARKET SDK arithmetic history complete tier=200 transitions=36
+GHOST MARKET SDK arithmetic history complete tier=300 transitions=36
+GHOST MARKET SDK arithmetic history complete tier=400 transitions=36
+GHOST MARKET UNSIGNED SDK HISTORIES MATCHED transitions=108 statements=105 inputs=141 outputs=234 fixture_fundings=24 graduations=3
+GHOST MARKET HOST HISTORY CHECKED transitions=108 links=105 markets=3
+GHOST MARKET RELATION REFUSAL graduation_changes_base_principal
+GHOST MARKET ISOLATED NEGATIVE PROCESS COMPLETE
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.56s
+
+running 8 tests
+test market_config::tests::all_fee_tiers ... ok
+test market_config::tests::exact_public_identity ... ok
+test market_config::tests::invalid_head_fields ... ok
+test market_config::tests::no_duplicate_roles_or_prv ... ok
+test market_config::tests::no_redemption_or_multiple_operations ... ok
+test market_config::tests::revocation_and_account_shape ... ok
+test market_config::tests::supply_and_decimals ... ok
+test market_config::tests::transition_market_and_head_binding ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+GHOST MARKET-BOUND ISOLATED VALIDATION COMPLETE: [local candidate path omitted]
+No proving keys, native transactions or release approval. Never deploy.

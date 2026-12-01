@@ -1,0 +1,69 @@
+{
+  "crates": [
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-circuit",
+      "registry": "crates.io",
+      "sha256": "de1b6c37be38aa54cec1c547107cfd2f25d4da7c7ebbbb13209f2af0a0614d86",
+      "version": "0.10.0"
+    },
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-client",
+      "registry": "crates.io",
+      "sha256": "3a166c6f19527205e2526d35e88a6aaf79ec23c0f0aa03ed1fc505df2226cd1e",
+      "version": "0.10.0"
+    },
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-hasher",
+      "registry": "crates.io",
+      "sha256": "586ea6741991290671566cd7125ed73a27028b0a81b6a5db63522fdee3d89e6d",
+      "version": "0.8.0"
+    },
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-instruction",
+      "registry": "crates.io",
+      "sha256": "8ee1bda07c99db7c412080da98ed05d3500d7fb6264d50213e742a7fd3e9b61a",
+      "version": "0.10.0"
+    },
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-interface",
+      "registry": "crates.io",
+      "sha256": "2ae17a9d46679cac7fa6877ae8e50c91d31d214260245c6eaf08b7a939ccbb11",
+      "version": "0.10.0"
+    },
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-keypair",
+      "registry": "crates.io",
+      "sha256": "0a89e50a18c806cb851e8c20780caea50779a1b00af4b56d878b5796328ffd7f",
+      "version": "0.10.0"
+    },
+    {
+      "declared_license": "Apache-2.0",
+      "name": "spr-transaction",
+      "registry": "crates.io",
+      "sha256": "f2e88c3b3c3a21b79c648445766e2f7a267903fcb5be445ab6ef33e394ae18e5",
+      "version": "0.10.0"
+    },
+    {
+      "declared_license": "MIT",
+      "name": "xark",
+      "registry": "crates.io",
+      "sha256": "4f539ebc1f0c65819eafede2b666538bc278efc89445b54a15084b2be9ff9907",
+      "version": "0.3.1"
+    },
+    {
+      "declared_license": "MIT",
+      "name": "xark-verifier",
+      "registry": "crates.io",
+      "sha256": "5522e76f154ca35847765348f127dc21e5ef6036442d264becea21f9150bf817",
+      "version": "0.3.1"
+    }
+  ],
+  "scope": "identity of nine original registry artifacts, not vendored or a complete dependency cache",
+  "source_bundle_sha256": "75d7ee6333b2505884b63fcdfb44313fed5e6171c952071c439456e5b1404261"
+}

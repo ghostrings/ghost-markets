@@ -1,0 +1,23 @@
+[package]
+name = "ghost-pv2-registration"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "ghost_pv2_registration"
+crate-type = ["cdylib", "lib"]
+
+[features]
+default = []
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+anchor-debug = []
+custom-heap = []
+custom-panic = []
+idl-build = ["anchor-lang/idl-build"]
+
+[dependencies]
+anchor-lang = "=0.32.1"

@@ -1,0 +1,13 @@
+{
+  "scope": "RUNNER_GUARD_ONLY",
+  "python_tests_passed": 15,
+  "real_subprocess_tests": 3,
+  "original_archive_pin_verified": true,
+  "actual_original_source_anchors_verified": true,
+  "diagnostic_cli": "SYNTAX_CHECKED_NOT_RUN_AGAINST_USER_CANDIDATE",
+  "rust_xark_execution": "NOT_PERFORMED",
+  "hang_root_cause": "NOT_ESTABLISHED",
+  "timeout_seconds": 120,
+  "heartbeat_seconds": 15,
+  "release": "BLOCKED"
+}
